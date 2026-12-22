@@ -39,6 +39,11 @@ export async function GET(_: NextRequest, context: { params: Promise<{ season: s
         secondPlace = "Jonathan"
         thirdPlace = "Joe"
     }
+    else if (seasonNumber === 51){
+        firstPlace = "Sharonda"
+        secondPlace = "Devin"
+        thirdPlace = "Eric"
+    }
     
     if (Number.isNaN(seasonNumber)) {
         return new Response(
